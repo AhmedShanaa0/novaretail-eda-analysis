@@ -1,0 +1,133 @@
+{
+  "currency": "GBP",
+  "audit": {
+    "rows_in": 541909,
+    "exact_duplicate_rows_kept": 5268,
+    "missing_customer_rows": 135080,
+    "missing_description_rows": 1454,
+    "cancellation_or_return_rows": 10624,
+    "administrative_rows": 3018,
+    "invalid_price_rows": 2517,
+    "product_revenue_rows": 536400,
+    "gross_product_revenue_gbp": 10270813.873,
+    "returns_revenue_gbp": -478694.17999999993,
+    "net_product_revenue_gbp": 9792119.693,
+    "missing_customer_net_revenue_gbp": 1506731.3699999999,
+    "identified_customer_net_revenue_gbp": 8285388.322999999
+  },
+  "customer_concentration": {
+    "identified_customers": 4362,
+    "identified_customer_net_revenue_gbp": 8285388.322999999,
+    "top_1%_share_of_identified_customer_revenue": 0.3029921691215342,
+    "top_5%_share_of_identified_customer_revenue": 0.4894794367986318,
+    "top_10%_share_of_identified_customer_revenue": 0.6027583796086609,
+    "top_20%_share_of_identified_customer_revenue": 0.7393374000341347
+  },
+  "monthly_net_product_revenue_gbp": {
+    "2010-12": 760400.5,
+    "2011-01": 580466.1099999999,
+    "2011-02": 500577.0,
+    "2011-03": 680590.64,
+    "2011-04": 482992.881,
+    "2011-05": 732312.51,
+    "2011-06": 724966.04,
+    "2011-07": 677831.031,
+    "2011-08": 702540.64,
+    "2011-09": 1013328.1810000001,
+    "2011-10": 1062574.33,
+    "2011-11": 1432322.49,
+    "2011-12": 441217.3399999999
+  },
+  "country_net_product_revenue_gbp": {
+    "United Kingdom": 8301136.593,
+    "Netherlands": 283479.54,
+    "EIRE": 259663.46,
+    "Germany": 200808.4,
+    "France": 182155.89,
+    "Australia": 136990.0,
+    "Switzerland": 52505.35,
+    "Spain": 51765.2,
+    "Belgium": 36662.96,
+    "Japan": 35419.79,
+    "Sweden": 35176.91,
+    "Norway": 32292.96,
+    "Portugal": 26871.52,
+    "Channel Islands": 19936.29,
+    "Finland": 18303.54,
+    "Denmark": 18042.14,
+    "Italy": 15276.34,
+    "Cyprus": 12931.29,
+    "Hong Kong": 9942.04,
+    "Singapore": 9120.39,
+    "Austria": 8698.32,
+    "Israel": 7907.82,
+    "Poland": 6853.14,
+    "Unspecified": 4749.79,
+    "Greece": 4425.52,
+    "Iceland": 4310.0,
+    "Canada": 3115.44,
+    "Malta": 1980.47,
+    "United Arab Emirates": 1864.78,
+    "USA": 1730.92,
+    "Lebanon": 1693.88,
+    "Lithuania": 1661.06,
+    "European Community": 1150.75,
+    "Brazil": 1143.6,
+    "RSA": 1002.3100000000001,
+    "Czech Republic": 671.72,
+    "Bahrain": 548.4,
+    "Saudi Arabia": 131.17
+  },
+  "top_products_by_net_revenue_gbp": [
+    {
+      "stock_code": "22423",
+      "description": "REGENCY CAKESTAND 3 TIER",
+      "net_revenue_gbp": 164762.19
+    },
+    {
+      "stock_code": "47566",
+      "description": "PARTY BUNTING",
+      "net_revenue_gbp": 98302.98
+    },
+    {
+      "stock_code": "85123A",
+      "description": "WHITE HANGING HEART T-LIGHT HOLDER",
+      "net_revenue_gbp": 97715.99
+    },
+    {
+      "stock_code": "85099B",
+      "description": "JUMBO BAG RED RETROSPOT",
+      "net_revenue_gbp": 92356.03
+    },
+    {
+      "stock_code": "23084",
+      "description": "RABBIT NIGHT LIGHT",
+      "net_revenue_gbp": 66756.59
+    },
+    {
+      "stock_code": "22086",
+      "description": "PAPER CHAIN KIT 50'S CHRISTMAS ",
+      "net_revenue_gbp": 63791.94
+    },
+    {
+      "stock_code": "84879",
+      "description": "ASSORTED COLOUR BIRD ORNAMENT",
+      "net_revenue_gbp": 58959.729999999996
+    },
+    {
+      "stock_code": "79321",
+      "description": "CHILLI LIGHTS",
+      "net_revenue_gbp": 53768.060000000005
+    },
+    {
+      "stock_code": "23298",
+      "description": "SPOTTY BUNTING",
+      "net_revenue_gbp": 42065.32
+    },
+    {
+      "stock_code": "22386",
+      "description": "JUMBO BAG PINK POLKADOT",
+      "net_revenue_gbp": 41619.66
+    }
+  ]
+}

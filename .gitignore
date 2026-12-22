@@ -216,3 +216,17 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Local dataset files (do not redistribute)
+data/*.csv
+data/*.xlsx
+
+# Broader local data/model artefacts (never publish)
+data/*.parquet
+data/*.zip
+data/*.pkl
+data/*.pickle
+models/
+*.joblib
+*.pkl
+*.pickle
