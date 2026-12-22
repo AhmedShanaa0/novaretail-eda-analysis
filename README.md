@@ -1,5 +1,7 @@
 # NovaRetail — Exploratory Data Analysis
 
+[![CI](https://github.com/AhmedShanaa0/novaretail-eda-analysis/actions/workflows/ci.yml/badge.svg)](https://github.com/AhmedShanaa0/novaretail-eda-analysis/actions/workflows/ci.yml)
+
 Portfolio EDA of the UCI Online Retail dataset (UK online retailer), covering sales trends, customers, and products with Python, Pandas, NumPy, Matplotlib, and Seaborn.
 
 ## Corrected rerun results
