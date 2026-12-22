@@ -14,4 +14,4 @@ jobs:
         with:
           python-version: "3.12"
       - run: pip install pandas numpy matplotlib seaborn pytest
-      - run: pytest -q
+      - run: PYTHONPATH=. pytest -q
